@@ -1,3 +1,11 @@
+ //GROUP 04 
+ //NAME                          REG NO  
+ /*SEIF KATAMBO KOMBO          BIT/E/2023/0018
+  OMNES CYPRIAN                BIT/D/2023/0008
+  FREDRICK  SHIGERA            BIT/E/2023/0007
+  */
+
+
 // Parent class
 class Employee {
   String name;
@@ -70,4 +78,4 @@ void main() {
   }
   
   print('\n=== SYSTEM END ===');
-}
+} 
