@@ -66,20 +66,23 @@ void main() {
       NonFictionBook("Modern Computing", "Fred Shingela", 60000, "Technology"));
 
   print("===== ONLINE BOOKSTORE =====");
+  print("Available Books:\n");
 
-  // Display books
+  // SHOW BOOK LIST CLEARLY
   for (int i = 0; i < bookstore.length; i++) {
-    print("\nBook ${i + 1}:");
+    print("Book ${i + 1}");
     bookstore[i].displayDescription();
+    print("----------------------------");
   }
 
-  // User details
+  // USER INPUT
   stdout.write("\nEnter your name: ");
   String customerName = stdin.readLineSync()!;
 
   stdout.write("Select book number to buy: ");
   int choice = int.parse(stdin.readLineSync()!) - 1;
 
+  // PURCHASE PROCESS
   if (choice >= 0 && choice < bookstore.length) {
     Book selectedBook = bookstore[choice];
     double discount = selectedBook.calculateDiscount();
